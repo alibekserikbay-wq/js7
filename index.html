@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Product list with cart</title>
+
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: hsla(6, 30%, 72%, 0.308);
+      }
+    </style>
+  </head>
+  <body>
+    <div style="margin-left: 90px">
+      <div>
+        <h1>Desserts</h1>
+      </div>
+      <div style="display: flex; gap: 40px">
+        <div>
+          <img
+            style="width: 230px; border-radius: 20px"
+            src="assets/images/image-waffle-desktop.jpg"
+            alt=""
+          />
+          <div
+            style="
+              display: flex;
+              background-color: white;
+              border: 1px solid black;
+              width: 150px;
+              justify-content: center;
+              border-radius: 40px;
+              position: relative;
+              margin-top: -30px;
+              margin-left: 40px;
+            "
+          >
+            <img src="assets/images/icon-add-to-cart.svg" alt="" />
+            <p><b>Add to Cart</b></p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <p style="margin: 0; opacity: 60%">Waffle</p>
+            <h3 style="margin: 0">Waffle with Berries</h3>
+            <h3 style="margin: 0; color: rgb(235, 146, 50)">$6.50</h3>
+          </div>
+        </div>
+        <div>
+          <img
+            style="width: 230px; border-radius: 20px"
+            src="assets/images/image-creme-brulee-desktop.jpg"
+            alt=""
+          />
+          <div
+            style="
+              display: flex;
+              background-color: white;
+              border: 1px solid black;
+              width: 150px;
+              justify-content: center;
+              border-radius: 40px;
+              position: relative;
+              margin-top: -30px;
+              margin-left: 40px;
+            "
+          >
+            <img src="assets/images/icon-add-to-cart.svg" alt="" />
+            <p><b>Add to Cart</b></p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <p style="margin: 0; opacity: 60%">Crème Brûlée</p>
+            <h3 style="margin: 0">Vanilla Bean Crème Brûlée</h3>
+            <h3 style="margin: 0; color: rgb(235, 146, 50)">$7.00</h3>
+          </div>
+        </div>
+        <div>
+          <img
+            style="width: 230px; border-radius: 20px"
+            src="assets/images/image-macaron-desktop.jpg"
+            alt=""
+          />
+          <div
+            style="
+              display: flex;
+              background-color: white;
+              border: 1px solid black;
+              width: 150px;
+              justify-content: center;
+              border-radius: 40px;
+              position: relative;
+              margin-top: -30px;
+              margin-left: 40px;
+            "
+          >
+            <img src="assets/images/icon-add-to-cart.svg " alt="" />
+            <p><b>Add to Cart</b></p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <p style="margin: 0; opacity: 60%">Macaron</p>
+            <h3 style="margin: 0">Macaron Mix of Five</h3>
+            <h3 style="margin: 0; color: rgb(235, 146, 50)">$8.00</h3>
+          </div>
+        </div>
+      </div>
+      <div style="display: flex; gap: 40px">
+        <div>
+          <img
+            style="width: 230px; border-radius: 20px"
+            src="assets/images/image-tiramisu-desktop.jpg"
+            alt=""
+          />
+          <div
+            style="
+              display: flex;
+              background-color: white;
+              border: 1px solid black;
+              width: 150px;
+              justify-content: center;
+              border-radius: 40px;
+              position: relative;
+              margin-top: -30px;
+              margin-left: 40px;
+            "
+          >
+            <img src="assets/images/icon-add-to-cart.svg" alt="" />
+            <p><b>Add to Cart</b></p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <p style="margin: 0; opacity: 60%">Tiramisu</p>
+            <h3 style="margin: 0">Classic Tiramisu</h3>
+            <h3 style="margin: 0; color: rgb(235, 146, 50)">$5.50</h3>
+          </div>
+        </div>
+        <div>
+          <img
+            style="width: 230px; border-radius: 20px"
+            src="assets/images/image-baklava-desktop.jpg"
+            alt=""
+          />
+          <div
+            style="
+              display: flex;
+              background-color: white;
+              border: 1px solid black;
+              width: 150px;
+              justify-content: center;
+              border-radius: 40px;
+              position: relative;
+              margin-top: -30px;
+              margin-left: 40px;
+            "
+          >
+            <img src="assets/images/icon-add-to-cart.svg" alt="" />
+            <p><b>Add to Cart</b></p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <p style="margin: 0; opacity: 60%">Baklava</p>
+            <h3 style="margin: 0">Pistachio Baklava</h3>
+            <h3 style="margin: 0; color: rgb(235, 146, 50)">$4.00</h3>
+          </div>
+        </div>
+        <div>
+          <img
+            style="width: 230px; border-radius: 20px"
+            src="assets/images/image-meringue-desktop.jpg"
+            alt=""
+          />
+          <div
+            style="
+              display: flex;
+              background-color: white;
+              border: 1px solid black;
+              width: 150px;
+              justify-content: center;
+              border-radius: 40px;
+              position: relative;
+              margin-top: -30px;
+              margin-left: 40px;
+            "
+          >
+            <img src="assets/images/icon-add-to-cart.svg " alt="" />
+            <p><b>Add to Cart</b></p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <p style="margin: 0; opacity: 60%">Pie</p>
+            <h3 style="margin: 0">Lemon Meringue Pie</h3>
+            <h3 style="margin: 0; color: rgb(235, 146, 50)">$5.00</h3>
+          </div>
+        </div>
+      </div>
+      <div style="display: flex; gap: 40px">
+        <div>
+          <img
+            style="width: 230px; border-radius: 20px"
+            src="assets/images/image-cake-desktop.jpg"
+            alt=""
+          />
+          <div
+            style="
+              display: flex;
+              background-color: white;
+              border: 1px solid black;
+              width: 150px;
+              justify-content: center;
+              border-radius: 40px;
+              position: relative;
+              margin-top: -30px;
+              margin-left: 40px;
+            "
+          >
+            <img src="assets/images/icon-add-to-cart.svg" alt="" />
+            <p><b>Add to Cart</b></p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <p style="margin: 0; opacity: 60%">Cake</p>
+            <h3 style="margin: 0">Red Velvet Cake</h3>
+            <h3 style="margin: 0; color: rgb(235, 146, 50)">$4.50</h3>
+          </div>
+        </div>
+        <div>
+          <img
+            style="width: 230px; border-radius: 20px"
+            src="assets/images/image-brownie-desktop.jpg"
+            alt=""
+          />
+          <div
+            style="
+              display: flex;
+              background-color: white;
+              border: 1px solid black;
+              width: 150px;
+              justify-content: center;
+              border-radius: 40px;
+              position: relative;
+              margin-top: -30px;
+              margin-left: 40px;
+            "
+          >
+            <img src="assets/images/icon-add-to-cart.svg" alt="" />
+            <p><b>Add to Cart</b></p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <p style="margin: 0; opacity: 60%">Brownie</p>
+            <h3 style="margin: 0">Salted Caramel Brownies</h3>
+            <h3 style="margin: 0; color: rgb(235, 146, 50)">$5.50</h3>
+          </div>
+        </div>
+        <div>
+          <img
+            style="width: 230px; border-radius: 20px"
+            src="assets/images/image-panna-cotta-desktop.jpg"
+            alt=""
+          />
+          <div
+            style="
+              display: flex;
+              background-color: white;
+              border: 1px solid black;
+              width: 150px;
+              justify-content: center;
+              border-radius: 40px;
+              position: relative;
+              margin-top: -30px;
+              margin-left: 40px;
+            "
+          >
+            <img src="assets/images/icon-add-to-cart.svg " alt="" />
+            <p><b>Add to Cart</b></p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <p style="margin: 0; opacity: 60%">Panna Cotta</p>
+            <h3 style="margin: 0">Vanilla Panna Cotta</h3>
+            <h3 style="margin: 0; color: rgb(235, 146, 50)">$6.50</h3>
+          </div>
+        </div>
+      </div>
+      <div
+        style="
+          background-color: white;
+          width: 350px;
+          height: 500px;
+          margin-left: 870px;
+          margin-top: -1000px;
+          border-radius: 7px;
+        "
+      >
+        <h3 style="color: brown; padding: 30px">Your Cart (7)</h3>
+      </div>
+    </div>
+    <script>
+      let cart = []; // Себет тізімі
+      const cartBox = document.querySelector(
+        'h3[style*="color: brown"]',
+      ).parentElement;
+
+      document
+        .querySelectorAll('div[style*="justify-content: center"]')
+        .forEach((button) => {
+          button.style.cursor = "pointer";
+
+          button.onclick = () => {
+            const info = button.parentElement;
+            const name = info.querySelector("h3").innerText;
+            const price = info.querySelector('h3[style*="color"]').innerText;
+
+            cart.push({ name, price });
+            updateCart();
+          };
+        });
+      function updateCart() {
+        const title = cartBox.querySelector("h3");
+        title.innerText = `Your Cart (${cart.length})`;
+
+        let listHTML = "";
+        cart.forEach((item, index) => {
+          listHTML += `
+        <div style="border-bottom: 1px solid #eee; padding: 10px;">
+          <p style="margin:0"><b>${item.name}</b></p>
+          <p style="margin:0; color: orange">${item.price}</p>
+        </div>`;
+        });
+
+        const listDiv =
+          document.getElementById("cart-list") || document.createElement("div");
+        listDiv.id = "cart-list";
+        listDiv.style.padding = "0 30px";
+        listDiv.innerHTML = listHTML;
+        cartBox.appendChild(listDiv);
+      }
+    </script>
+  </body>
+</html>
